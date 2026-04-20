@@ -1,0 +1,6 @@
+{
+  "compilerOptions": {
+    "types": ["@playwright/test"],
+    "lib": ["ES2015", "DOM"]
+  }
+}
